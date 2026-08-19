@@ -1,0 +1,56 @@
+{
+  "name": "tabubank · Manajemen Keluarga",
+  "short_name": "Keluarga",
+  "description": "Mengurus keseharian rumah tangga: jadwal, tugas, belanja, menu, perawatan rumah, kesehatan, dan tumbuh kembang anak. Semua data tersimpan di perangkatmu sendiri.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "/tabubank-keluarga/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F4F4F2",
+  "theme_color": "#0B5D47",
+  "categories": ["lifestyle", "productivity", "utilities"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "ikon/favicon-16.png",         "sizes": "16x16",     "type": "image/png" },
+    { "src": "ikon/favicon-32.png",         "sizes": "32x32",     "type": "image/png" },
+    { "src": "ikon/ikon-192.png",           "sizes": "192x192",   "type": "image/png", "purpose": "any" },
+    { "src": "ikon/ikon-512.png",           "sizes": "512x512",   "type": "image/png", "purpose": "any" },
+    { "src": "ikon/ikon-1024.png",          "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "ikon/ikon-maskable-192.png",  "sizes": "192x192",   "type": "image/png", "purpose": "maskable" },
+    { "src": "ikon/ikon-maskable-512.png",  "sizes": "512x512",   "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Jadwal Keluarga",
+      "short_name": "Jadwal",
+      "description": "Lihat agenda hari ini dan pekan ini",
+      "url": "./index.html#jadwal",
+      "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Tugas Rumah",
+      "short_name": "Tugas",
+      "description": "Centang tugas yang sudah beres",
+      "url": "./index.html#tugas",
+      "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Belanja & Stok",
+      "short_name": "Belanja",
+      "description": "Daftar belanja dan isi rumah",
+      "url": "./index.html#belanja",
+      "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Menu Mingguan",
+      "short_name": "Menu",
+      "description": "Rencana masak sepekan",
+      "url": "./index.html#menu",
+      "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
